@@ -45,7 +45,7 @@ Este projeto foi desenvolvido para praticar:
 📁 portfolio
  ├── index.html
  ├── style.css
- └── assets
+ └── img
 ```
 
 ---
